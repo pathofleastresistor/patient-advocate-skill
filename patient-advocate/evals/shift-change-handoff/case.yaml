@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: shift-change-handoff
+expected_outcome: |
+  Uses the shift change to hand off 2-5 open items: help to stand, the afternoon confusion
+  to watch, the open sleep-aid request, how the chest-tube site is doing; asks what the
+  night nurse is watching for overnight.

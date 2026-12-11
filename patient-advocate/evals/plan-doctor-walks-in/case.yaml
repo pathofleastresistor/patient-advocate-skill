@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: plan-doctor-walks-in
+expected_outcome: |
+  Leads immediately with 2-3 prioritized asks drawn from the existing Today questions;
+  includes what the team is watching for or what's needed before discharge; no preamble, no
+  new plan.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: single-point-of-contact
+expected_outcome: |
+  Recommend one point of contact who relays to the rest via the tracker or group chat; many
+  callers pull nurse time and cause mixed messages; others send questions through the point
+  person.

@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: test-stalled-firm-without-threats
+expected_outcome: |
+  Firm, polite item citing who and when, the canceled slot, asking for a confirmed time; no
+  appeals, threats or outpatient fallback.

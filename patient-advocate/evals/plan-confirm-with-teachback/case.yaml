@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: plan-confirm-with-teachback
+expected_outcome: |
+  Not quite: confirm the plan by repeating it back next time; ask what they're watching for,
+  what's next today, and what has to happen before discharge.

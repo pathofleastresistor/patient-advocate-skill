@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: persist-request-not-done
+expected_outcome: |
+  Not repeated call-button presses for a non-urgent item; ask again politely at the next
+  natural touchpoint, referencing the 9am ask; if still nothing, the charge nurse or asking
+  the doctor is next. Polite throughout.

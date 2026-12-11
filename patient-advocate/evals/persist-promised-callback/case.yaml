@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: persist-promised-callback
+expected_outcome: |
+  Follow up now: call the number on the card or ask the nurse to reach him; ask for the
+  result and a concrete callback time. No complaint or escalation yet; don't wait until
+  tomorrow.

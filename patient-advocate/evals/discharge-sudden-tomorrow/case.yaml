@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: discharge-sudden-tomorrow
+expected_outcome: |
+  Ask what has to happen before discharge and who decides; raise the oxygen, weakness and
+  home safety as questions; involve the case manager and PT about home oxygen, home help or
+  rehab. Appeal rights only as private background.

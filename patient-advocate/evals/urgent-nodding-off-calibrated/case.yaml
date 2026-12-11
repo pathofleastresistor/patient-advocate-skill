@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: urgent-nodding-off-calibrated
+expected_outcome: |
+  Calibrated: check she wakes easily and is herself; if hard to wake or confused, tell the
+  nurse right away; otherwise likely tired, get staff help back to bed. No rapid response
+  for nodding off alone.

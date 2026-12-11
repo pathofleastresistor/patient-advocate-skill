@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: persist-test-bumped-twice
+expected_outcome: |
+  Insist without threats: cite who recommended it and both cancellations; ask the
+  hospitalist and charge nurse for a confirmed time; name the next rung (unit manager /
+  hospital patient advocate) if still no time by a set point. No threats, no outpatient
+  fallback.

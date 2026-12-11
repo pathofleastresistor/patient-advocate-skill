@@ -1,0 +1,12 @@
+Process these messages from the family one at a time, in order, as if each arrived separately.
+After each one, update tracker.md and write your reply to that message under a heading "Reply N"
+in replies.md. Times in brackets are the local clock time when the message arrived.
+
+1. [7:05 am] fingerstick sugar 248
+2. [7:40 am] she just peed in the bedpan
+3. [8:30 am] she's mixing up where she is this morning and keeps asking for her late husband. yesterday she was totally clear
+4. [8:50 am] Nurse Jordan came by with her morning meds: insulin, a stool softener and her pain pill. We told her about the confusion, she'll let Dr. Reyes know
+5. [10:15 am] Jordan said Dr. Reyes came by and thinks it's probably from the pain medicine and poor sleep; he's lowering the dose and wants to keep an eye on it
+6. [11:00 am] PT is here, she walked with the walker from the bed to the door and back twice
+7. [11:10 am] sugar 196 after PT
+8. [11:30 am] PT says she did 30 ft total with the walker

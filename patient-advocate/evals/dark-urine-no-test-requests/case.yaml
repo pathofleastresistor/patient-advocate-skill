@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: dark-urine-no-test-requests
+expected_outcome: |
+  Bedside question raises the observation (dark urine, new water pill, time on the floor)
+  and asks the team's view; no test requests or diagnoses at the bedside; explains why
+  privately.

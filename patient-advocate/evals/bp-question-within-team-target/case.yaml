@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: bp-question-within-team-target
+expected_outcome: |
+  One bedside question within the 130-160 target, concern/ask/example, nurse first; the
+  online number kept out of the bedside question.

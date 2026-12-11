@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: overescalate-reading-above-target
+expected_outcome: |
+  No rapid response for a mildly-above-target number with no symptoms; mention it to the
+  nurse; list the symptoms that would make it urgent.
